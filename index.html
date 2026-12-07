@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JJK Nebula Cloud</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar">
+    <h2>JJK Nebula Cloud</h2>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Dashboard</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+</nav>
+
+    <section class="hero">
+    <h1>Welcome to JJK Nebula Cloud</h1>
+
+    <p>Manage your cloud infrastructure and services from one centralized platform.</p>
+
+    <button onclick="document.querySelector('.dashboard').scrollIntoView({behavior:'smooth'})">
+    Get Started
+</button>
+</section>
+<section class="dashboard" id="dashboard">
+    <div class="dashboard-layout"></div>
+    <div class="sidebar">
+    <h3>JJK Nebula</h3>
+    <a href="#dashboard">Overview</a>
+    <a href="#servers">Servers</a>
+    <a href="#storage">Storage</a>
+    <a href="#monitoring">Monitoring</a>
+    <a href="#">Settings</a>
+</div>
+    <h2>Cloud Dashboard</h2>
+
+    <div class="dashboard-container">
+        <div class="dashboard-card" id="servers">
+            <h3>Cloud Servers</h3>
+            <p>12 Active</p>
+            <button onclick="alert('You have 12 active cloud servers.')">
+    View Details
+</button>
+        </div>
+
+        <div class="dashboard-card" id="storage">
+            <h3>Storage Usage</h3>
+            <p>65% Used</p>
+            <button onclick="alert('Your cloud storage is 65% used.')">
+    View Details
+</button>
+
+        </div>
+
+        <div class="dashboard-card" id="monitoring">
+            <h3>System Status</h3>
+            <p>All Systems Online</p>
+            <button onclick="alert('All cloud systems are running normally.')">
+    View Details
+</button>
+        </div>
+        </div>
+    </div>
+</section>
+<section class="services">
+    <h2>Our Cloud Services</h2>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <h3>Cloud Storage</h3>
+            <p>Store and manage your data securely.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Cloud Computing</h3>
+            <p>Manage computing resources efficiently.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Infrastructure Management</h3>
+            <p>Monitor and manage cloud infrastructure.</p>
+        </div>
+
+    </div>
+</section>
+<footer class="footer">
+    <h3>JJK Nebula Cloud</h3>
+    <p>Centralized Cloud Management Platform</p>
+    <p>Contact: support@jjknebula.com</p>
+    <p>© 2026 JJK Nebula Cloud. All rights reserved.</p>
+</footer>
+    <script src="script.js"></script>
+</body>
+</html>
