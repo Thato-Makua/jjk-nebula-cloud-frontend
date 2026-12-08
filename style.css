@@ -42,15 +42,57 @@ p {
 }
 .hero {
     text-align: center;
-    padding: 120px 20px;
+    padding: 150px 20px;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
     background:
-        linear-gradient(rgba(11, 17, 32, 0.6), rgba(11, 17, 32, 0.6)),
+        linear-gradient(
+            135deg,
+            rgba(11, 17, 32, 0.85),
+            rgba(30, 64, 175, 0.65)
+        ),
         url("https://images.unsplash.com/photo-1451187580459-43490279c0fa");
+
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 12px;
 }
-    
+
+.hero h1 {
+    font-size: 48px;
+    color: #ffffff;
+    margin-bottom: 20px;
 }
+
+.hero p {
+    font-size: 18px;
+    color: #dbeafe;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.hero button {
+    background: #38bdf8;
+    color: #0b1120;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
 
 .hero h1 {
     font-size: 42px;
@@ -238,4 +280,15 @@ p {
 .footer p {
     color: #cbd5e1;
     font-size: 14px;
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
 }
