@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - JJK Nebula Cloud</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>JJK Nebula Cloud</h1>
+        <p>Admin Employee Management</p>
+    </header>
+
+    <main>
+        <h2>Manage Employees</h2>
+
+        <form id="employeeForm">
+            <input type="text" id="employeeName"
+                placeholder="Employee Name" required>
+
+            <input type="email" id="employeeEmail"
+                placeholder="Employee Email" required>
+
+            <input type="text" id="employeeRole"
+                placeholder="Employee Role" required>
+
+            <button type="submit">Add Employee</button>
+        </form>
+
+        <h2>Employee List</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                </tr>
+            </thead>
+            <tbody id="employeeList"></tbody>
+        </table>
+    </main>
+<script>
+const employeeForm = document.getElementById("employeeForm");
+const employeeList = document.getElementById("employeeList");
+
+employeeForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("employeeName").value;
+    const email = document.getElementById("employeeEmail").value;
+    const role = document.getElementById("employeeRole").value;
+
+    const row = document.createElement("tr");
+
+    row.innerHTML = `
+    <td class="name">${name}</td>
+    <td class="email">${email}</td>
+    <td class="role">${role}</td>
+    <td>
+        <button type="button" class="edit-btn">Edit</button>
+        <button type="button" class="delete-btn">Delete</button>
+    </td>
+`;
+
+row.querySelector(".delete-btn").addEventListener("click", function() {
+    row.remove();
+});
+
+row.querySelector(".edit-btn").addEventListener("click", function() {
+    document.getElementById("employeeName").value =
+        row.querySelector(".name").textContent;
+
+    document.getElementById("employeeEmail").value =
+        row.querySelector(".email").textContent;
+
+    document.getElementById("employeeRole").value =
+        row.querySelector(".role").textContent;
+
+    row.remove();
+});
+
+    employeeList.appendChild(row);
+    employeeForm.reset();
+
+    alert("Employee added successfully!");
+});
+</script>
+</body>
+</html>
